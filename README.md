@@ -4,12 +4,6 @@
 
 <p align="center">
   <a href="https://www.barracontab.com.br/">
-    <img src="https://www.barracontab.com.br/images/logo-barra.jpeg" alt="Logo Barra Contabilidade" width="380" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.barracontab.com.br/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=782C24&center=true&vCenter=true&width=640&lines=Valorize+seu+tempo%2C+deixe+a+parte+t%C3%A9cnica+conosco.;Solu%C3%A7%C3%B5es+cont%C3%A1beis%2C+fiscais+e+trabalhistas.;H%C3%A1+mais+de+30+anos+ao+seu+lado+em+cada+etapa." alt="Valorize seu tempo, deixe a parte técnica conosco" />
   </a>
 </p>
